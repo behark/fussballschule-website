@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a2e;
+  
+  /* Sporty Color Palette */
+  --electric-blue: #0066ff;
+  --electric-blue-dark: #0052cc;
+  --electric-blue-light: #3385ff;
+  --grass-green: #22c55e;
+  --grass-green-dark: #16a34a;
+  --vibrant-orange: #ff6b00;
+  --vibrant-yellow: #fbbf24;
+  --pure-white: #ffffff;
+  --dark-navy: #1a1a2e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-electric-blue: var(--electric-blue);
+  --color-electric-blue-dark: var(--electric-blue-dark);
+  --color-electric-blue-light: var(--electric-blue-light);
+  --color-grass-green: var(--grass-green);
+  --color-grass-green-dark: var(--grass-green-dark);
+  --color-vibrant-orange: var(--vibrant-orange);
+  --color-vibrant-yellow: var(--vibrant-yellow);
+  --color-pure-white: var(--pure-white);
+  --color-dark-navy: var(--dark-navy);
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Montserrat', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
